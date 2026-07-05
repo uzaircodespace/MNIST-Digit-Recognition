@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MNIST Digit Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>MNIST Digit Recognition</h1>
+
+<canvas id="canvas" width="280" height="280"></canvas>
+
+<br><br>
+
+<button id="clearBtn">Clear</button>
+<button id="predictBtn">Predict</button>
+
+<h2 id="result">Prediction: -</h2>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
